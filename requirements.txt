@@ -1,0 +1,8 @@
+# Core pipeline — no external dependencies required (uses Python stdlib only)
+
+# Optional: enable LLM-based classification in part2_classify.py
+openai>=1.0.0
+python-dotenv>=1.0.0
+
+# Optional: for data analysis/exploration
+pandas>=2.0.0
